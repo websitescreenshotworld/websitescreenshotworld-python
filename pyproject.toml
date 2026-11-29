@@ -31,7 +31,8 @@ classifiers = [
 dev = ["pytest==9.2.0", "ruff==0.17.3", "mypy==2.4.0"]
 
 [project.urls]
-Homepage = "https://websitescreenshotworld.com"
+Homepage = "https://www.websitescreenshotworld.com"
+Documentation = "https://www.websitescreenshotworld.com/api-documentation/client-libraries"
 Source = "https://github.com/websitescreenshotworld/websitescreenshotworld-python"
 Changelog = "https://github.com/websitescreenshotworld/websitescreenshotworld-python/blob/main/CHANGELOG.md"
 Issues = "https://github.com/websitescreenshotworld/websitescreenshotworld-python/issues"

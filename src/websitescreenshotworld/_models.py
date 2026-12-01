@@ -101,6 +101,10 @@ class Capture:
     captured_at: datetime | None
     final_url: str | None
     """Where the browser ended up, when the page redirected."""
+    page_title: str | None
+    """The page's title once the page had loaded. ``None`` when it has none."""
+    page_description: str | None
+    """The page's description meta tag, or its ``og:description`` when it has no other."""
     media_sha256: str | None
     download_url: str | None
     """Valid for 60 minutes and reissued by ``get``. ``None`` for files and bucket uploads."""
@@ -135,6 +139,8 @@ class Capture:
             page_http_status=data.get("page_http_status"),
             captured_at=parse_optional_datetime(data.get("captured_at")),
             final_url=data.get("final_url"),
+            page_title=data.get("page_title"),
+            page_description=data.get("page_description"),
             media_sha256=data.get("media_sha256"),
             download_url=data.get("download_url"),
             expires_at=parse_optional_datetime(data.get("expires_at")),
